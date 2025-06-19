@@ -33,10 +33,3 @@ Il faut d’abord exporter les résultats obtenus à l’aide du bouton "Exporte
 * un récapitulatif des étudiants sans proposition.
 
 Une fois l’export terminé, il suffit de fermer l’application de manière classique. L’utilisation de Mob’INSA est alors terminée pour le jury en cours.
-
-
-
-
-
-
-## A l'arrêt
