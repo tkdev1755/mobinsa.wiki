@@ -20,8 +20,8 @@ Les fichiers dans le dossier view n'introduisent que des éléments d'affichage 
 
 # Fonctionnement de l’application
 ## Au démarrage
-Un fichier exécutable sera fourni à l'utilisateur qui n'aura plus que à cliquer dessus puis se laisser guider par l'application et [la notice utilisateur](https://docs.craft.do/editor/d/619321b9-0ece-5e18-d63b-961d9f378f24/466477CD-1A11-44C3-B305-CFFDD76AC968/b/E2C7E607-37AE-480D-8C1E-7F5DC4492A96/Notice-Utilisateur?s=Sd786BJkohaaHZJPLkCkDDN33sE2F8GjFgZTFhk63Dof).
-Si l'utilisateur se révèle être un administrateur qui a besoin au code alors il le trouvera via cette repository publique. Pour comprendre, analyser et modifier le code et sutout comprendre les modifications qui seront alors apportées à l'exécutable Mob'INSA, il est important de se munir de [la notice contributeur](https://docs.craft.do/editor/d/619321b9-0ece-5e18-d63b-961d9f378f24/466477CD-1A11-44C3-B305-CFFDD76AC968/b/0DD4A62E-5A93-4B95-9562-370E4FF1974D/Notice-Contributeur?s=Sd786BJkohaaHZJPLkCkDDN33sE2F8GjFgZTFhk63Dof)
+Un fichier exécutable sera fourni à l'utilisateur qui n'aura plus que à cliquer dessus puis se laisser guider par l'application et [la notice utilisateur](https://tkdocs.craft.me/cDa5md84MM1wgG).
+Si l'utilisateur se révèle être un administrateur qui a besoin au code alors il le trouvera via cette repository publique. Pour comprendre, analyser et modifier le code et sutout comprendre les modifications qui seront alors apportées à l'exécutable Mob'INSA, il est important de se munir de [la notice contributeur](https://tkdocs.craft.me/7NgOekskGiZ72A)
 
 ## A l'arrêt
 
