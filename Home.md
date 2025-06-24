@@ -1,35 +1,10 @@
-# Ébauche de documentation
-Ce document vise à expliquer le fonctionnement de l’application
+## Bienvenue sur le wiki du projet MobINSA, vous retrouverez ici toutes les informations nécessaire pour décoder, modifier et compiler le projet
 
-# Accès à la documentation
-Pour retrouver toute la documentation qui informe l'utilisateur, via la notice utilisateur, ou l'administrateur, via la notice administrateur, [veuillez cliquer ici](https://docs.craft.do/editor/d/619321b9-0ece-5e18-d63b-961d9f378f24/466477CD-1A11-44C3-B305-CFFDD76AC968?s=Sd786BJkohaaHZJPLkCkDDN33sE2F8GjFgZTFhk63Dof)
+Si vous souhaitez apporter des modifications au projet, nous vous recommandons de suivre l’ordre de lecture des pages suivante 
 
-# Fichiers importants
-> Tous les fichiers cités ici sont dans le dossier lib à la racine du projet
+### 1. [Comment compiler le tout](https://github.com/tkdev1755/mobinsa/wiki/Comment-compiler-le-tout) : Permet de préparer l’environnement de développement pour tout compiler
+### 2. [Comment écrire du code Dart](https://github.com/tkdev1755/mobinsa/wiki/Comment-écrire-du-code-Dart) : Permet d'apprendre à écrire du code dans le langage qu'on a utilisé
+### 3. [Comprendre la structure d'une app flutter](https://github.com/tkdev1755/mobinsa/wiki/Comprendre-la-structure-d'une-app-Flutter) : Permet de comprendre comment est organisé un projet crée à l'aide du framework flutter
+### 4. [Comment est structuré notre projet](https://github.com/tkdev1755/mobinsa/wiki/Comment-est-structuré-notre-projet) : Permet de comprendre comment est architecturé notre projet 
 
-* main.dart : permet de lancer l'application
-
-* model/Choice.dart : contient la classe et les méthodes des objets associés aux choix des candidats
-* model/School.dart : contient la classe et les méthodes des objets associés aux écoles tirées de l'excel des écoles
-* model/Student.dart : contient la classe et les méthodes des objets associés aux élèves tirées de l'excel des élèves
-* model/Stats.dart : contient la classe et les méthodes de Stats qui est un objet créé dans l'objectif de réaliser la preview
-* model/parser : contient la classe et les méthodes de parser, un objet permettant de parser les fichiers Excels d'entrées et de réaliser les excels de sorties
-
-
-Les fichiers dans le dossier view n'introduisent que des éléments d'affichage et font appels aux fonctions des fichiers cités plus haut
-
-# Fonctionnement de l’application
-## Au démarrage
-Un fichier exécutable sera fourni à l'utilisateur qui n'aura plus que à cliquer dessus puis se laisser guider par l'application et [la notice utilisateur](https://tkdocs.craft.me/cDa5md84MM1wgG).
-Si l'utilisateur se révèle être un administrateur qui a besoin au code alors il le trouvera via cette repository publique. Pour comprendre, analyser et modifier le code et sutout comprendre les modifications qui seront alors apportées à l'exécutable Mob'INSA, il est important de se munir de [la notice contributeur](https://tkdocs.craft.me/7NgOekskGiZ72A)
-
-## A l'arrêt
-
-Pour arrêter l’application Mob’INSA, rien de plus simple :
-Il faut d’abord exporter les résultats obtenus à l’aide du bouton "Exporter", ce qui génère un fichier Excel comportant plusieurs feuilles :
-
-* un récapitulatif général,
-* un récapitulatif des étudiants ayant reçu une proposition,
-* un récapitulatif des étudiants sans proposition.
-
-Une fois l’export terminé, il suffit de fermer l’application de manière classique. L’utilisation de Mob’INSA est alors terminée pour le jury en cours.
+Une fois toutes ces pages lues, vous êtes en mesure d’apporter vos propres modifications à tout ces fichiers
